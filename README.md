@@ -1,16 +1,19 @@
 ## Hi there 👋
+I'm Dwiti
+Senior Data Analyst | Power BI Specialist
+Bridging the gap between commercial insights and Agentic AI.
 
-<!--
-**dwitibh/dwitibh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Technical Focus
+Expertise: Commercial Insight Analysis & Power BI Architecture.
 
-Here are some ideas to get you started:
+ML Foundation: Experienced in classical Machine Learning models.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Current Pursuit: Actively mastering Agentic AI and autonomous workflows.
+
+🤝 Collaboration
+Ask Me About: Domain knowledge in commercial strategy and advanced data visualization.
+
+Let's Connect On: Anything related to Agentic AI—I'm looking to contribute to and learn from active projects!
+
+🛠 Tech Stack
+Power BI | SQL | Python | Scikit-learn | Agentic Frameworks (Learning)
